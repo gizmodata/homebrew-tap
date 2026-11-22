@@ -1,8 +1,8 @@
 # The version and checksum below are rewritten by scripts/bump_hardcharger.py after each
 # Hardcharger release; everything else is maintained here.
 cask "hardcharger-desktop" do
-  version "2.13.4"
-  sha256 "763da453f945549209851d7a3dc05f7d6e9efd57dfc85800956446a64a03c320"
+  version "2.14.0"
+  sha256 "5749495bc6c243942d8231212e4020049393c1e856577366fd0941cc626bb526"
 
   url "https://github.com/gizmodata/hardcharger/releases/download/v#{version}/Hardcharger-desktop-macos-arm64.dmg"
   name "Hardcharger"
