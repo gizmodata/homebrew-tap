@@ -7,24 +7,24 @@
 class GizmosqlLts < Formula
   desc "GizmoSQL (LTS channel) — Flight SQL server on the DuckDB LTS release"
   homepage "https://github.com/gizmodata/gizmosql"
-  version "1.42.4"
+  version "1.42.5"
   license "Apache-2.0"
 
   on_macos do
     depends_on macos: :sequoia
     if Hardware::CPU.arm?
-      url "https://github.com/gizmodata/gizmosql/releases/download/v1.42.4/gizmosql_cli_macos_arm64_lts.zip"
-      sha256 "65bc4fc6a3f6e220e8f151aeb5dd17f3e39ce13f553fb1ff26a1b37cd8e12d1a"
+      url "https://github.com/gizmodata/gizmosql/releases/download/v1.42.5/gizmosql_cli_macos_arm64_lts.zip"
+      sha256 "db798ab4d92f1e38d4f702abde6f3d5704795d55e4804dbb659480f3da1b4ecb"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/gizmodata/gizmosql/releases/download/v1.42.4/gizmosql_cli_linux_arm64_lts.zip"
-      sha256 "b521513edab026a0a7c942d1b51259a31580d204e557ae31058a52af5fbd8356"
+      url "https://github.com/gizmodata/gizmosql/releases/download/v1.42.5/gizmosql_cli_linux_arm64_lts.zip"
+      sha256 "46786e5a64bf54ef3f9e7ba1b075f7cc18765ffaa6cede179e7a1613e9814ee9"
     elsif Hardware::CPU.intel?
-      url "https://github.com/gizmodata/gizmosql/releases/download/v1.42.4/gizmosql_cli_linux_amd64_lts.zip"
-      sha256 "84e60b7b17c6ee5f4ce2d563d7b82f15d2f526af474637e640eb20d38e1d26b3"
+      url "https://github.com/gizmodata/gizmosql/releases/download/v1.42.5/gizmosql_cli_linux_amd64_lts.zip"
+      sha256 "cc84081ec38ce7225225645e60636340645755083da10c2b47b8a6f4bb77051c"
     end
   end
 
