@@ -9,7 +9,7 @@
 class Hardcharger < Formula
   desc "Remote DuckDB 2.0 SQL server with its command-line client and web UI"
   homepage "https://github.com/gizmodata/hardcharger"
-  version "2.14.0"
+  version "2.14.1"
   license "Apache-2.0"
 
   livecheck do
@@ -21,19 +21,19 @@ class Hardcharger < Formula
     depends_on arch: :arm64
     depends_on macos: :sequoia
     on_arm do
-      url "https://github.com/gizmodata/hardcharger/releases/download/v2.14.0/hardcharger-macos-arm64.tar.gz"
-      sha256 "513a21a0470b8e86ba247ee4dc997d993dc24cdc6c299b539f56ab6d46cf09c2"
+      url "https://github.com/gizmodata/hardcharger/releases/download/v2.14.1/hardcharger-macos-arm64.tar.gz"
+      sha256 "c47b518afed13391497eea06cb07acc435212c7797cfc1cffa252a91c3d9b382"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/gizmodata/hardcharger/releases/download/v2.14.0/hardcharger-linux-amd64.tar.gz"
-      sha256 "8b35a69982be8fccc79bcccd979ff7eb0deb0224bdd80f8f2edef3e6723f936e"
+      url "https://github.com/gizmodata/hardcharger/releases/download/v2.14.1/hardcharger-linux-amd64.tar.gz"
+      sha256 "ac14bc94add418794cc0557951048feffb8134198650c0ceabba426350532511"
     end
     on_arm do
-      url "https://github.com/gizmodata/hardcharger/releases/download/v2.14.0/hardcharger-linux-arm64.tar.gz"
-      sha256 "b8c45f84454bfa313c817ac3fcda23043e1ca5598eab751d78518d088fe3ab8a"
+      url "https://github.com/gizmodata/hardcharger/releases/download/v2.14.1/hardcharger-linux-arm64.tar.gz"
+      sha256 "1e1038304c5962b72ec8e00c1e4b4b5331b871693237630423509ac83388632f"
     end
   end
 
